@@ -1,0 +1,21 @@
+# Core Web & UI Framework
+streamlit>=1.35.0
+
+# HTTP & Web Scraping
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=5.2.0
+
+# Data Analysis & Scientific Computing
+pandas>=2.2.0
+numpy>=1.26.0
+
+# Information Retrieval & Text Processing
+PySastrawi>=1.2.0
+scikit-learn>=1.4.0
+
+# Visualization
+plotly>=5.20.0
+
+# Testing
+pytest>=8.0.0
